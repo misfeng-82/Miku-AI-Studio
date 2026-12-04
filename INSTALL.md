@@ -12,7 +12,7 @@
 | 源码运行 | 要改功能 / 二次开发 | `git clone` + `npm ci` + `node src/server.js` |
 | 在线体验 | 只想看看界面 | 仓库主页的演示站地址（功能受浏览器限制，画布出图建议用桌面版） |
 
-**安装包下载**：[MikuAI-Studio-1.0.6-安装包.zip](https://aka.doubaocdn.com/s/HqlIiXbtmb)（80.2 MB）
+**安装包下载**：[MikuAI-Studio-1.0.6-安装包.zip](https://aka.doubaocdn.com/s/3IeDvgqUpH)（80.2 MB）
 
 ---
 

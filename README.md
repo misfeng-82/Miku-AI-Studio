@@ -10,7 +10,7 @@
 
 | 包 | 适合谁 | 链接 |
 | --- | --- | --- |
-| **安装包**（zip，80.2 MB，含 `安装.bat`） | 解压 → 双击 `安装.bat` → 桌面出快捷方式；覆盖安装不动剧本与主体资产图 | [MikuAI-Studio-1.0.6-安装包.zip](https://aka.doubaocdn.com/s/HqlIiXbtmb) |
+| **安装包**（zip，80.2 MB，含 `安装.bat`） | 解压 → 双击 `安装.bat` → 桌面出快捷方式；覆盖安装不动剧本与主体资产图 | [MikuAI-Studio-1.0.6-安装包.zip](https://aka.doubaocdn.com/s/3IeDvgqUpH) |
 | **安装向导版**（exe，78 MB，v1.0.5） | 想要「下一步 → 下一步」的向导安装 | [MikuAI-Setup-1.0.5.exe](https://github.com/misfeng-82/Miku-AI-Studio/releases/download/v1.0.5/MikuAI-Setup-1.0.5.exe) |
 | **便携包**（zip，77.6 MB，v1.0.5） | 解压到任意目录，双击 `Start.bat` 就跑，不写注册表 | [MikuAI-Studio-Portable-1.0.5.zip](https://github.com/misfeng-82/Miku-AI-Studio/releases/download/v1.0.5/MikuAI-Studio-Portable-1.0.5.zip) |
 | 全部版本 | 历史版本与更新说明 | [Releases](https://github.com/misfeng-82/Miku-AI-Studio/releases) |
