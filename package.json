@@ -1,7 +1,7 @@
 {
   "name": "miku-ai-studio",
-  "version": "1.0.0",
-  "description": "Miku AI创作平台：抓取爆款 -> 剧本生成 -> 剧本评估 -> 剧本优化",
+  "version": "1.0.6",
+  "description": "Miku AI 创作平台：漫剧工作台（主体资产·分镜·一键成片）+ 无限画布（技能/引用）+ 剧本引擎（爆款情报→剧本→质量门）",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

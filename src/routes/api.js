@@ -31,7 +31,7 @@ import * as settingsRepo from '../repo/settingsRepo.js';
 import { normalizeSettings, maskSettings, PRESETS, chatComplete } from '../agent/llmClient.js';
 import * as llmClient from '../agent/llmClient.js';
 import * as llmUsageRepo from '../repo/llmUsageRepo.js';
-import { status as llmModeStatus } from '../agent/llm.js';
+import { status as llmModeStatus, complete as llmComplete } from '../agent/llm.js';
 import * as exportService from '../services/exportService.js';
 import * as imageService from '../services/imageService.js';
 import * as indexDb from '../repo/indexDb.js';

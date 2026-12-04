@@ -8,11 +8,11 @@
 
 | 方式 | 适合谁 | 拿到什么 |
 | --- | --- | --- |
-| **安装包（推荐）** | 只想用，不改代码 | `MikuAI-Studio-1.0.1-安装包.zip` → 解压后双击 `安装.bat` |
+| **安装包（推荐）** | 只想用，不改代码 | `MikuAI-Studio-1.0.6-安装包.zip` → 解压后双击 `安装.bat` |
 | 源码运行 | 要改功能 / 二次开发 | `git clone` + `npm ci` + `node src/server.js` |
 | 在线体验 | 只想看看界面 | 仓库主页的演示站地址（功能受浏览器限制，画布出图建议用桌面版） |
 
-**安装包下载**：[MikuAI-Studio-1.0.1-安装包.zip](https://aka.doubaocdn.com/s/I9ZhvhVZcU)（80.2 MB）
+**安装包下载**：[MikuAI-Studio-1.0.6-安装包.zip](https://aka.doubaocdn.com/s/HqlIiXbtmb)（80.2 MB）
 
 ---
 
@@ -27,7 +27,7 @@
 
 ### 1.2 解压 + 安装
 
-1. 解压 `MikuAI-Studio-1.0.1-安装包.zip`，得到 `MikuAI-Studio-1.0.1/`
+1. 解压 `MikuAI-Studio-1.0.6-安装包.zip`，得到 `MikuAI-Studio-1.0.6/`
 2. 进入该文件夹，**双击 `安装.bat`**
 3. 它会做三件事：
    - 把程序复制到 `%LOCALAPPDATA%\MikuAI-Studio`
@@ -42,8 +42,8 @@
 
 | 入口 | 地址 | 说明 |
 | --- | --- | --- |
-| 主工作台 | `http://127.0.0.1:8788` | 21 个功能入口（剧本、漫剧工作台、资产库…） |
-| 无限画布 | `http://127.0.0.1:5181/canvas/` | 节点式出图 / 出片 |
+| 主工作台 | `http://127.0.0.1:8788` | 23 个功能入口（漫剧工作台、无限画布、剧本引擎、资产库…） |
+| 无限画布 | `http://127.0.0.1:5181/` | 节点式出图 / 出片 |
 
 首次启动会弹浏览器窗口；端口被占用时启动失败，见第 5 节。
 
@@ -114,9 +114,9 @@ node src/server.js      # 主服务 8787，无限画布 5180
 
 ## 6. 校验你拿到的是不是正版安装包
 
-- 文件名：`MikuAI-Studio-1.0.1-安装包.zip`
+- 文件名：`MikuAI-Studio-1.0.6-安装包.zip`
 - 大小：约 **80.2 MB**
-- 解压后根目录名：`MikuAI-Studio-1.0.1`
+- 解压后根目录名：`MikuAI-Studio-1.0.6`
 - 内含 `安装.bat`、`MikuAI-Studio\MikuAI-Studio.exe`、`MikuAI-Studio\node.exe`
 
 版本号对不上就不要装，回仓库要最新链接。

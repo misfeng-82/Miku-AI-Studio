@@ -13,6 +13,14 @@ const MIME = {
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  // 静态目录里放风格样片 / 图标：不登记就一律 octet-stream，<img> 在浏览器里不渲染
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.png': 'image/png',
+  '.webp': 'image/webp',
+  '.gif': 'image/gif',
+  '.mp4': 'video/mp4',
+  '.woff2': 'font/woff2',
 };
 
 export function withRequestId(req, res) {

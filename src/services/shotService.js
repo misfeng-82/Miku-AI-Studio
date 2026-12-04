@@ -17,7 +17,7 @@ import { SPLIT_SYSTEM, buildSplitUser } from '../assets/shotSpec.js';
 import { stylePromptSuffix } from '../assets/stylePresets.js';
 import { analyzeCast, castPromptBlock } from './castService.js';
 import {
-  normalizeSegments, gateReport, deterministicSegments, buildAnchors, anchorsFromCast,
+  normalizeSegments, gateReport, boardCheck, deterministicSegments, buildAnchors, anchorsFromCast,
   boardStats, flattenShots, sizeLabel, moveLabel,
 } from '../engine/shots.mjs';
 
@@ -147,6 +147,9 @@ export async function splitEpisode({ script, outline, ep, styleId, aspect = '9:1
     stats: boardStats(segments),
     gates,
     passed: gates.every((g) => g.ok),
+    // 分镜体检：逐条指出「起幅/落幅/秒点/台词说不完/同景别三连/越轴」这类具体问题，
+    // 不阻断生成，只给改稿一个清单（比 gateReport 更细，gateReport 管的是能不能出片）
+    warns: boardCheck(segments, { anchors, episode }),
     degraded,
     error,
     rounds,
